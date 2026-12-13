@@ -1,14 +1,14 @@
 # Character Type Checker (Python)
 
-A simple Python program that determines whether a given character is a vowel, consonant, or not an alphabet.
+A Python command-line program that identifies whether an entered character is a vowel, consonant, or not an alphabet.
 
 ## How It Works
 
-1. Accepts a single character as input.
-2. Checks whether the input contains exactly one alphabetic character.
-3. Returns **Not an alphabet** if the input is invalid or contains a non-letter.
+1. Prompts the user to enter a single English alphabetic character.
+2. Removes leading and trailing whitespace using `strip()`.
+3. Validates that the input contains exactly one alphabetic character.
 4. Converts the character to lowercase for case-insensitive checking.
-5. Identifies vowels (`a, e, i, o, u`) and classifies all other letters as consonants.
+5. Classifies the character as a **Vowel**, **Consonant**, or **Not an alphabet**.
 
 ## Usage
 
@@ -18,21 +18,30 @@ Run the script:
 python char_type.py
 ```
 
-## Example
+## Example Outputs
 
 ```text
+Enter a single English alphabetic character: E
 E -> Vowel
+
+Enter a single English alphabetic character: k
 k -> Consonant
+
+Enter a single English alphabetic character: 9
 9 -> Not an alphabet
+
+Enter a single English alphabetic character: ab
+ab -> Not an alphabet
 ```
 
 ## Technical Details
 
 - **Language:** Python 3
 - **Function:** `char_type(ch)`
-- **Input validation:** Uses `len()` and `isalpha()`.
-- **Case handling:** Uses `lower()` for case-insensitive comparison.
-- **Classification:** Uses a set for vowel membership testing.
+- **Input:** User-provided string.
+- **Validation:** Uses `len()` and `isalpha()`.
+- **Case handling:** Uses `lower()`.
+- **Vowel checking:** Uses set membership.
 - **Return type:** String.
 - **Time complexity:** O(1) for single-character input.
 - **Space complexity:** O(1)
